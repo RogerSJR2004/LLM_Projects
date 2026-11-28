@@ -6,7 +6,7 @@ This work is part of my journey as an AI & Data Science engineer, where I explor
 
 ---
 
-## 🔍 Overview
+## Overview
 
 This repository includes projects built around:
 
@@ -19,16 +19,16 @@ Each project emphasizes **clarity, reproducibility**, and **real-world applicabi
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
-### 🧠 LangChain Projects
+### LangChain Projects
 > Modular LLM pipelines using chains, memory, tools, and RAG.
 
 - chatbot-langchain/: Conversational AI with tool usage and memory.
 - rag-qa-system/: Retrieval-Augmented Generation pipeline with custom embeddings.
 - agentic-task-executor/: LangChain agent with dynamic tool selection and feedback loops.
 
-### 🔁 LangGraph Projects
+### LangGraph Projects
 > Building stateful, multi-agent systems with workflow graphs.
 
 - multi-agent-langgraph/: Agents that collaborate over structured tasks.
@@ -37,7 +37,7 @@ Each project emphasizes **clarity, reproducibility**, and **real-world applicabi
 
 ---
 
-## ⚙️ Technologies Used
+## Technologies Used
 
 | Category       | Tools / Frameworks                                           |
 |----------------|---------------------------------------------------------------|
